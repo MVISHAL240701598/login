@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - My Awesome Project</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+    </div>
+
+    <header class="app-header dashboard-header">
+        <h1 id="project-title">My Awesome Project</h1>
+        <button id="logout-btn" class="btn-secondary">Logout</button>
+    </header>
+
+    <main class="dashboard-container">
+        <div class="dashboard-card glass-effect">
+            <h2>Welcome to your Dashboard</h2>
+            <p>You have successfully logged in without a database!</p>
+            
+            <div class="stats-grid">
+                <div class="stat-box glass-effect">
+                    <h3>Users</h3>
+                    <p class="stat-number">1</p>
+                </div>
+                <div class="stat-box glass-effect">
+                    <h3>Sessions</h3>
+                    <p class="stat-number">1</p>
+                </div>
+                <div class="stat-box glass-effect">
+                    <h3>Status</h3>
+                    <p class="stat-number status-active">Active</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
